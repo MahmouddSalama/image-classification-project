@@ -1,0 +1,5 @@
+*.h5
+data/Test/
+data/Train/
+
+weights/model_vgg16_last copy
